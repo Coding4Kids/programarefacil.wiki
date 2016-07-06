@@ -2,15 +2,14 @@
   
 |Nome  |Link  |
 |---|---|  
-|Raspberry Pi |[Ver aqui]()  |  
-|Scratch  |[Ver mais]()  |  
-|Circuitos com uma Breadboard  |[Ver mais]()  |  
-|Ligar um LED  |[Ver mais]()  |  
-|Jogo das Luzes |[Ver mais]()  |  
-|Projeto Alarme  |[Ver mais]()  |  
-|Stop Motion  |[Ver aqui]()  |  
-|Minecraft e Python  |[Ver mais]()  |  
-|Raspberry Pi Avançado  |[Ver aqui]()  |  
-|Construir o meu Media Center  |[Ver mais]() |  
+|Raspberry Pi |[Ver aqui](https://github.com/Coding4Kids/programarefacil/wiki/Raspberry Pi)  |  
+|Scratch  |[Ver mais](https://github.com/Coding4Kids/programarefacil/wiki/Scratch)  |  
+|Circuitos com uma Breadboard  |[Ver mais](https://github.com/Coding4Kids/programarefacil/wiki/Breadboard)  |  
+|Jogo das Luzes |[Ver mais](https://github.com/Coding4Kids/programarefacil/wiki/Jogo das Luzes)  |  
+|Projeto Alarme  |[Ver mais](https://github.com/Coding4Kids/programarefacil/wiki/Projeto Alarme)  |  
+|Câmara Stop Motion  |[Ver aqui](https://github.com/Coding4Kids/programarefacil/wiki/Câmara Stop Motion)  |  
+|Minecraft e Python  |[Ver mais](https://github.com/Coding4Kids/programarefacil/wiki/Minecraft)  |  
+|Raspberry Pi Avançado  |[Ver aqui](https://github.com/Coding4Kids/programarefacil/wiki/Raspberry Pi Avançado)  |  
+|Construir o meu Media Center  |[Ver mais](https://github.com/Coding4Kids/programarefacil/wiki/Media Center) |  
   
 ![Reading](https://media.giphy.com/media/VgY4dDdN1W3NS/giphy.gif)  
