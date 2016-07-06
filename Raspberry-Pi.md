@@ -54,3 +54,6 @@ Mas é necessária porque é bastante mais rápida.
 1. Liga o cabo de alimentação à entrada de alimentação MicroUSB  
 1. Parabéns, o RPi vai arrancar!  
   
+Para ligar à WIFI usa a password fornecida.  
+![WIFI](http://giphy.com/gifs/my-ng-edits-jZQYpOayigFDa)  
+  
