@@ -1,4 +1,4 @@
-#### O que é?
+#### 1. O que é?
   
 Um computador é uma máquina capaz de realizar tratamento automático de dados.  
   
@@ -40,7 +40,7 @@ Se houver corrente é um 1, se não houver é um 0.
 A memória principal tem um tamanho inferior ao dos discos rígidos, porque é muito mais cara. 
 Mas é necessária porque é bastante mais rápida.  
   
-#### Como montar o RPi  
+#### 2. Como montar o RPi  
   
 1. Identificar os componentes do RPi  
 2. Montar corretamente o RPi  
