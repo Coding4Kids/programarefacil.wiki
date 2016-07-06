@@ -1,5 +1,3 @@
-![Matrix](https://media.giphy.com/media/10zxDv7Hv5RF9C/giphy.gif)  
-  
 |Nome  |Link  |
 |---|---|  
 |Raspberry Pi |[Ver aqui](https://github.com/Coding4Kids/programarefacil/wiki/Raspberry Pi)  |  
