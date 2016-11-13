@@ -1,8 +1,8 @@
-#### 1. O que é?
+### 1. O que é?
   
 Um computador é uma máquina capaz de realizar tratamento automático de dados.  
   
-##### Componentes  
+#### Componentes  
   
 Os principais componentes de um computador são os seguintes:
 * Placa Mãe  
@@ -26,7 +26,7 @@ No Raspberry Pi (RPi) temos:
 * GPIO: Pinos usados para ligar outros dispositivos, envia corrente elétrica  
 * LED de estado  
   
-##### Como funciona  
+#### Como funciona  
   
 Tudo funciona à base de 0’s e 1’s. Por isso o computador está cheio de pequenos interruptores que deixam passar corrente, ou não – os transístores.
 Se houver corrente é um 1, se não houver é um 0.  
@@ -40,9 +40,12 @@ Se houver corrente é um 1, se não houver é um 0.
 A memória principal tem um tamanho inferior ao dos discos rígidos, porque é muito mais cara. 
 Mas é necessária porque é bastante mais rápida.  
   
-#### 2. Como montar o RPi  
+### 2. Como montar o RPi  
   
 1. Identificar os componentes do RPi  
+  
+![Componentes Raspberry Pi](http://www.intorobotics.com/wp-content/uploads/2014/01/rsz_od9s_hjud9f_jvgdfj9g0dfjimgiodf_j9g0kdfmglkdj0gkdf00011.jpg)  
+  
 2. Montar corretamente o RPi  
   
 ##### Instruções de Montagem do RPi  
