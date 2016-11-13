@@ -1,20 +1,26 @@
-O R aspberry Pi pode ser ligado a componentes externos, tais como lâmpadas, sensores, motores, etc., e pode ser programado em várias linguagens, desde linguagens simples e introdutórias, como o Scratch, até linguagens profissionais, como o Python.
-Objetivos
-● Compreender princípios básicos de eletrónica e montar um sistema eletrónico simples, com recurso a uma Breadboard, LEDs e resistências
-● Explorar como o RPi pode alimentar e controlar um sistema eletrónico externo com recurso aos pinos GPIO e a linha de comandos (S hell) do RPi
-● Utilizar a linguagem de programação introdutória Scratch para controlar o sistema eletrónico
-Material
-● 1 Raspberry Pi
-● 1 B readboard
-● 1 LED (Díodo Emissor de Luz) ● 1 Resistência 1KΩ
-● 2 Jumper wires (fios de ligação)
-Figura 1: Material a usar na montagem do circuito. “Programar é fácil!”, U.Porto Jr, FEUP, Julho de 2015 programarefacil.com - 13
-     
-  Figura 2: Número dos pinos por disposição física.
-Figura 3: Esquema de montagem do circuito na b readboard.
-   Figura 4. E xemplo de montagem do circuito da Figura 3.
-“Programar é fácil!”, U.Porto Jr, FEUP, Julho de 2015 programarefacil.com - 14
- 
+O Raspberry Pi pode ser ligado a componentes externos, tais como
+lâmpadas, sensores, motores, etc., e pode ser programado em várias
+linguagens, desde linguagens simples e introdutórias, como o Scratch,
+até linguagens profissionais, como o Python.  
+  
+### Objetivos  
+* Compreender princípios básicos de eletrónica e montar um sistema eletrónico simples, com recurso a uma Breadboard, LEDs e resistências.  
+* Explorar como o RPi pode alimentar e controlar um sistema eletrónico externo com recurso aos pinos GPIO e a linha de comandos (Shell) do RPi.  
+* Utilizar a linguagem de programação introdutória Scratch para controlar o sistema eletrónico.  
+
+### Material
+|Nome  |Quantidade  |  
+|---|---|
+|Raspberry Pi  |1  |  
+|Breadboard  |1  |  
+|LED (Díodo Emissor de Luz)  |1  |  
+|Resistência 1KΩ  |1  |  
+|Jumper Wire (fios de ligação)  |2  |  
+  
+![Raspberry Pi Pinos por disposição física](https://www.raspberrypi.org/documentation/usage/gpio/images/a-and-b-physical-pin-numbers.png)  
+
+[Diagrama Interativo de Pinos GPIO](http://pinout.xyz/)
+  
  A – Montar o Circuito
 1. GarantequeoRPiestádesligadodacorrente.
 2. Liga o terminal fêmea (ver Figura 1) de um J umper wire ao p ino 6 do
