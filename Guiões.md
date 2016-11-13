@@ -10,4 +10,4 @@
 |Raspberry Pi Avançado  |[Ver aqui](https://github.com/Coding4Kids/programarefacil/wiki/Raspberry Pi Avançado)  |  
 |Construir o meu Media Center  |[Ver mais](https://github.com/Coding4Kids/programarefacil/wiki/Media Center) |  
   
-![Reading](https://media.giphy.com/media/VgY4dDdN1W3NS/giphy.gif)  
+![Projetos](https://media.giphy.com/media/fE4fJMVcegB1e/giphy.gif)
